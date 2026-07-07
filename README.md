@@ -32,11 +32,12 @@ Buy the original version of OPL2LPT and for more info: https://www.serdashop.com
 | D-Sub 25P R/A Male Connector     | P2         | 1        | Mouser 523-L717SDB25P1ACH3R                                  |
 | Header 2P 2.54mm                 | P3, W1     | 2        | Mouser 855-M20-9990246                                       |
 | 3F07 3.5mm Stereo Audio Jack     | P4         | 1        | https://www.aliexpress.com/i/32478957056.html                |
-| 1k 1/4W Resistor                 | R1, R2, R3 | 3        | Mouser 279-YR1B1K0CC                                         |
+| 1k 1/4W Resistor                 | R2         | 1        | https://www.aliexpress.com/item/1005007539842999.html        |
+| 4.7k 1/4W Resistor               | R1, R3     | 2        | https://www.aliexpress.com/item/1005007539842999.html        |
 | 10k WH148  Potentiometer         | R4         | 1        | https://www.aliexpress.com/item/32998649900.html             |
-| 10k 1/4W Resistor                | R5, R6     | 2        | Mouser 279-YR1B10KCC                                         |
+| 10k 1/4W Resistor                | R5, R6     | 2        | https://www.aliexpress.com/item/1005007539842999.html        |
 | TSW DIP-6\*6\*11 Key             | S1         | 1        | https://www.aliexpress.com/item/32725384168.html             |
-| Crystal HC-49S 3.58MHz           | Y1         | 1        | Mouser 449-LFXTAL032257BULK                                  |
+| Crystal HC-49S 3.58MHz           | Y1         | 1        | https://www.aliexpress.com/item/1005007449446230.html        |
 
 ## Notes for Assembling & Testing
 - 5V DC power is needed, either from Mini-USB port or external power pins
@@ -49,7 +50,7 @@ Buy the original version of OPL2LPT and for more info: https://www.serdashop.com
 
 - Using 74LS04 to substitute 74HC04 for the Pierce oscillator is not recommended
 
-  **Note**: If the oscillator doesn't work, replace the two 1k ohms resistors around the 74HC04 IC with higher value resistors such as 4.7k ohms. Fine tuning for 100pF (101) MLCC capacitor around the 74HC04 may be also needed.
+  **Note**: If the oscillator doesn't work, replace the two 4.7k ohms resistors around the 74HC04 IC with lower value resistors such as 1k ohms. Fine tuning for 100pF (101) MLCC capacitor around the 74HC04 may be also needed.
 
 - Available open-source drivers for this project:
   - on MS-DOS: https://github.com/pdewacht/adlipt
@@ -79,9 +80,10 @@ Buy the original version of OPL2LPT and for more info: https://www.serdashop.com
     Thanks for **@zhblue** for your awesome *.stl models
   
   - Change directory structure for GitHub repo
-
 - Version 1.1.0:
   - Fix clock problem caused by unsuitable resistors and capacitor for Pierce oscillator
   - Add Bill of Material and some images for this README document
   - Export PDF version for schematic and PCB documents
-
+- Version 1.1.1:
+  - Fix resistors used with the oscillator
+  - Export PNG Schematic
